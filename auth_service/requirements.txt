@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pymysql
+PyJWT
+passlib[bcrypt]
+pydantic
+cryptography
